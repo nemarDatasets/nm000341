@@ -1,5 +1,5 @@
 {
-  "Name": "Cattan, Rodrigues & Congedo 2019 — Passive Head-Mounted Display Music-Listening EEG dataset (PHMD)",
+  "Name": "Cattan, Rodrigues & Congedo 2019 \u2014 Passive Head-Mounted Display Music-Listening EEG dataset (PHMD)",
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
   "DatasetType": "derivative",
@@ -26,10 +26,12 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.2617084",
-      "URL": "https://doi.org/10.5281/zenodo.2617084"
+      "URL": "https://doi.org/10.5281/zenodo.2617084",
+      "Version": "1"
     },
     {
-      "DOI": "doi:10.5281/zenodo.2617084"
+      "DOI": "10.5281/zenodo.2617084",
+      "Version": "1"
     }
   ],
   "Keywords": [
