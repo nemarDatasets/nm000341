@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cattan, Rodrigues & Congedo 2019 — Passive Head-Mounted Display Music-Listening EEG dataset (PHMD)",
-  "description": "This dataset contains 16-channel electroencephalographic recordings from 12 healthy participants who listened to music (Bach inventions on harpsichord) while fixating a visual marker, with and without a passive head-mounted display (a headset containing only a smartphone). Each participant completed 10 one-minute eyes-open blocks in randomized order, 5 with the smartphone switched off and 5 with it switched on. It was collected in a pilot experiment at GIPSA-lab, Grenoble, in 2017 to assess the impact of passive VR headsets on EEG signal quality.",
-  "methods_description": "EEG was recorded with a g.USBamp amplifier and OpenViBE software at 512 Hz from 16 wet electrodes (EasyCap, 10-20 system), referenced to the right earlobe with ground at AFz and no digital filtering. Participants sat about 50 cm from a screen wearing the EEG cap and a Samsung Gear headset. Each of 10 randomized blocks lasted 1 minute with eyes open, and triggers marked block onset (1 = smartphone off, 2 = smartphone on).",
+  "description": "This dataset contains 16-channel EEG recordings from 12 healthy participants who listened to harpsichord music while fixating on a marker, with and without a passive head-mounted display (a smartphone-based VR headset with no electronics of its own). Each participant completed ten one-minute eyes-open blocks, five with the smartphone switched off and five with it switched on, in randomized order. Data were collected in a pilot experiment at GIPSA-lab, Grenoble, in 2017 to assess how passive VR devices affect EEG signal quality.",
+  "methods_description": "EEG was recorded with a g.USBamp amplifier and OpenViBE software at 512 Hz from 16 wet EasyCap electrodes (10-20 layout), referenced to the right earlobe with ground at AFz, and with no digital filter applied. Participants sat about 50 cm from a screen wearing the EEG cap and a Samsung Gear headset. Ten one-minute blocks were presented in a randomized sequence, alternating between smartphone switched-off and switched-on conditions, with triggers marking block onsets.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,24 +13,24 @@
   },
   "keywords": [
     {
+      "term": "EEG"
+    },
+    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "Virtual Reality"
+      "term": "virtual reality"
     },
     {
-      "term": "passive head-mounted display"
-    },
-    {
-      "term": "music listening"
+      "term": "head-mounted display"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "EEG signal quality"
+      "term": "music listening"
     }
   ],
   "related_identifiers": [
@@ -75,6 +75,7 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -82,5 +83,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "b770fc04aee3d752881d6bc8452c6a711c28d0d5c5ae2e89b289945cc66c1ca0"
+  "source_hash": "963faed58e4b04b783b8d97963b860c971f6683bb3760c876568ca0ace880d2e"
 }
