@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cattan, Rodrigues & Congedo 2019 — Passive Head-Mounted Display Music-Listening EEG dataset (PHMD)",
-  "description": "This dataset contains 16-channel EEG recordings from 12 healthy participants who listened to harpsichord music while fixating on a marker, with and without a passive head-mounted display (a smartphone-based VR headset with no electronics of its own). Each participant completed ten one-minute eyes-open blocks, five with the smartphone switched off and five with it switched on, in randomized order. Data were collected in a pilot experiment at GIPSA-lab, Grenoble, in 2017 to assess how passive VR devices affect EEG signal quality.",
-  "methods_description": "EEG was recorded with a g.USBamp amplifier and OpenViBE software at 512 Hz from 16 wet EasyCap electrodes (10-20 layout), referenced to the right earlobe with ground at AFz, and with no digital filter applied. Participants sat about 50 cm from a screen wearing the EEG cap and a Samsung Gear headset. Ten one-minute blocks were presented in a randomized sequence, alternating between smartphone switched-off and switched-on conditions, with triggers marking block onsets.",
+  "description": "This dataset contains 16-channel EEG recordings from 12 healthy participants who listened to music while wearing a passive head-mounted display, a display with no electronics other than a smartphone, with the smartphone either switched on or switched off. Each participant completed ten one-minute eyes-open resting blocks, five per condition, in randomized order. Data were recorded in a pilot experiment at GIPSA-lab, Grenoble, in 2017 to assess how passive VR headsets affect EEG signal quality.",
+  "methods_description": "EEG was recorded with a g.USBamp amplifier and an EasyCap 16-electrode wet cap at 512 Hz using OpenViBE, with the reference on the right earlobe and ground at AFz. No digital filter was applied and no Faraday cage was used. Participants sat about 50 cm from a screen, fixated on a marker and listened to Bach inventions played on harpsichord. Ten one-minute blocks were run in randomized order, five with the smartphone switched off and five with it switched on. Triggers marked the start of each block.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,12 +13,12 @@
   },
   "keywords": [
     {
-      "term": "EEG"
-    },
-    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "EEG"
     },
     {
       "term": "virtual reality"
@@ -27,10 +27,10 @@
       "term": "head-mounted display"
     },
     {
-      "term": "resting state"
+      "term": "music listening"
     },
     {
-      "term": "music listening"
+      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -71,17 +71,19 @@
     "eeg"
   ],
   "sizes": [
-    "516 MB (25 files)"
+    "824 MB (49 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".html",
     ".json",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "963faed58e4b04b783b8d97963b860c971f6683bb3760c876568ca0ace880d2e"
+  "source_hash": "7127f188ac16adeddd6b7f7dd840326b2ebfb41b1796acac8f195feaea662548"
 }
